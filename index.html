@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy 6th Monthsary 💕</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <div class="logo">6 Months of <span>Us</span></div>
+      <button id="menuToggle" class="menu-btn" aria-expanded="false" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#gallery">Memories</a></li>
+        <li><a href="#letter">Love Letter</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <h1 class="hero-title">Happy <span>6th Monthsary</span>, My Love 💕</h1>
+        <p class="hero-sub">With you, every day begins in the warmest light of love.</p>
+        <div class="hero-cta">
+          <a href="#gallery" class="btn">See our memories</a>
+          <a href="#letter" class="btn btn-ghost">Read my letter</a>
+        </div>
+
+        <!-- countdown -->
+        <div class="countdown" aria-live="polite">
+          <div class="time-item">
+            <span id="days">00</span><small>Days</small>
+          </div>
+          <div class="time-item">
+            <span id="hours">00</span><small>Hours</small>
+          </div>
+          <div class="time-item">
+            <span id="minutes">00</span><small>Minutes</small>
+          </div>
+          <div class="time-item">
+            <span id="seconds">00</span><small>Seconds</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- floating hearts -->
+      <div id="floatings" class="floatings" aria-hidden="true"></div>
+    </section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section gallery-section">
+  <h2 class="section-title">Memories</h2>
+  <p class="section-sub">Captured chapters of us.</p>
+
+  <div class="slideshow" aria-roledescription="carousel">
+    <button class="slide-btn prev" id="prevBtn" aria-label="Previous photo">‹</button>
+    <div class="slides" id="slides">
+      <img src="01.jpg" alt="Memory 1" class="slide active" />
+      <img src="04.jpg" alt="Memory 2" class="slide" />
+      <img src="06.jpg" alt="Memory 3" class="slide" />
+      <img src="02.jpg" alt="Memory 4" class="slide" />
+      <img src="05.jpg" alt="Memory 5" class="slide" />
+      <img src="03.jpg" alt="Memory 6" class="slide" />
+    </div>
+    <button class="slide-btn next" id="nextBtn" aria-label="Next photo">›</button>
+  </div>
+
+  <div class="thumbs" id="thumbs"></div>
+</section>
+
+
+    <!-- LOVE LETTER -->
+    <section id="letter" class="section letter-section">
+      <h2 class="section-title">A Love Letter</h2>
+      <div class="letter-card">
+        <p class="letter-text">
+          My dearest —Love<br><br>
+          From the first shy smiles to these six warm months, you have been my light and calm.
+          Even when we have fights, my heart never forgets how much I love you and how lucky I am to have you.
+          I love the way you laugh, the small kindnesses you give, and how being with you makes the world softer.
+          Thank you for every memory and for all the ones we haven't made yet. Forever yours.
+        </p>
+        <p class="letter-sign">— Always, Your <strong>Love</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with Love, Francis ❤️</p>
+  </footer>
+
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
